@@ -56,6 +56,7 @@ Os itens são para fins educativos e de referência e não constituem recomenda�
 
 ## Ferramentas e Calculadoras
 
+- [Calculadora de Financiamento Price e SAC](https://z-ax.com/pt/loancalc/) - Simula parcela, juros totais e tabela de amortização pelos sistemas Price e SAC, no navegador e sem cadastro.
 - [Calculadora do Cidadão (Banco Central)](https://www3.bcb.gov.br/CALCIDADAO/publico/exibirFormCorrecaoValores.do?method=exibirFormCorrecaoValores) - Corrige valores por IPCA, Selic, CDI e outros índices, e simula aplicações e financiamentos.
 - [ReVar — Apuração de Renda Variável (Receita Federal)](https://www.gov.br/pt-br/servicos/apurar-imposto-sobre-renda-variavel) - Apura o imposto de renda sobre operações de renda variável a partir dos dados da B3, pelo e-CAC.
 - [Simulador do Tesouro Direto](https://www.tesourodireto.com.br/simuladores/) - Projeta a rentabilidade de títulos públicos por valor aplicado e prazo.
